@@ -945,7 +945,7 @@ function ir(v){
  document.querySelectorAll("#subm a").forEach(a=>a.classList.toggle("act",a.dataset.v===v||(v==="producto"&&a.dataset.v==="tienda")));
  document.querySelectorAll(".vista").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));
  document.querySelectorAll("#menu a:not(#nav-cp)").forEach(a=>a.classList.toggle("act",a.dataset.v===v&&v==="complice"));
- if(v==="carrito")pintarPaso();
+ if(v==="carrito"){if(paso===4)paso=1;pintarPaso();}
  if(v==="compras")pintarCompras();
  window.scrollTo({top:0});
 }
